@@ -22,7 +22,9 @@ Con Pixi, todas las tareas (`pixi run ...`) están resumidas en
 
 Lo que cambia con el TurtleBot 4 físico respecto al simulador (red, acceso al
 robot, base de carga, seguridad de la base, cámara, reloj) está resumido en
-[README-tb4-real.md](README-tb4-real.md).
+[README-tb4-real.md](README-tb4-real.md). Los problemas más habituales con el
+robot real y su solución, en
+[README-tb4-problemas.md](README-tb4-problemas.md).
 
 Los comandos usan `~/rsocial` como directorio del workspace; puedes usar otra
 sustituyendo esa ruta.

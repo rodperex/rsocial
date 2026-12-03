@@ -6,6 +6,9 @@ cuando la hay. La instalación y el simulador están en
 [README-pixi-install.md](README-pixi-install.md), y los ejemplos en
 [README-examples.md](README-examples.md).
 
+Si algo falla, los problemas más habituales y su solución están resumidos en
+[README-tb4-problemas.md](README-tb4-problemas.md).
+
 ## Al empezar cada sesión
 
 1. Enciende el robot y espera a que el display muestre su IP (ver
@@ -22,7 +25,8 @@ cuando la hay. La instalación y el simulador están en
    ```
 
    Si faltan topics o el robot no responde, ver
-   [Si el robot deja de responder o desaparecen nodos](#si-el-robot-deja-de-responder-o-desaparecen-nodos).
+   [Si el robot deja de responder o desaparecen nodos](#si-el-robot-deja-de-responder-o-desaparecen-nodos)
+   o [README-tb4-problemas.md](README-tb4-problemas.md).
 
    Si vas a usar ejemplos 3D, comprueba también que la cámara publica la
    imagen completa y la profundidad (ver
